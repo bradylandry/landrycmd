@@ -16,10 +16,10 @@
   },
   "dependencies": {
     "@astrojs/mdx": "^8.1.6",
-    "@astrojs/rss": "^4.0.19",
+    "@astrojs/rss": "^4.0.20",
     "@astrojs/vercel": "^11.0.17",
-    "@upstash/redis": "^1.40.0",
-    "astro": "^7.4.12"
+    "@upstash/redis": "^1.41.1",
+    "astro": "^7.4.14"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
