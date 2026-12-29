@@ -15,16 +15,16 @@
     "test": "node --experimental-strip-types --import ./test/register-hooks.mjs --test test/private-data.test.ts test/load-private.test.ts test/case-study.test.ts test/lab-dialog.test.ts test/profile-hero.test.ts test/lab-wire-geometry.test.ts test/study.test.ts test/safe-compare.test.ts test/focus-ring.test.ts test/lab-embed.test.ts test/stack-upgrade.test.ts"
   },
   "dependencies": {
-    "@astrojs/mdx": "^8.1.6",
-    "@astrojs/rss": "^4.0.19",
+    "@astrojs/mdx": "^8.2.0",
+    "@astrojs/rss": "^4.0.20",
     "@astrojs/vercel": "^11.0.17",
-    "@upstash/redis": "^1.40.0",
+    "@upstash/redis": "^1.41.1",
     "astro": "^7.4.12"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@types/node": "^24.19.2",
-    "jsdom": "^31.0.1",
+    "jsdom": "^31.2.0",
     "vite": "^8.3.6"
   }
 }
